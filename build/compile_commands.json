@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/root/workspace/http-echo-server/build",
+  "command": "/usr/bin/cc  -I/root/workspace/http-echo-server/. -O3 -DNDEBUG -std=gnu17 -o CMakeFiles/http-echo-server.dir/src/main.c.o -c /root/workspace/http-echo-server/src/main.c",
+  "file": "/root/workspace/http-echo-server/src/main.c",
+  "output": "CMakeFiles/http-echo-server.dir/src/main.c.o"
+},
+{
+  "directory": "/root/workspace/http-echo-server/build/libs",
+  "command": "/usr/bin/cc  -I/root/workspace/http-echo-server/. -O3 -DNDEBUG -std=gnu17 -o CMakeFiles/core.dir/helpers.c.o -c /root/workspace/http-echo-server/libs/helpers.c",
+  "file": "/root/workspace/http-echo-server/libs/helpers.c",
+  "output": "libs/CMakeFiles/core.dir/helpers.c.o"
+}
+]
